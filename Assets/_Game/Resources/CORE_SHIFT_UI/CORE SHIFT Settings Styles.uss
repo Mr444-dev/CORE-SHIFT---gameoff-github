@@ -1,0 +1,193 @@
+.settings-root {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    display: none;
+    opacity: 0;
+    justify-content: center;
+    align-items: center;
+    transition-property: opacity;
+    transition-duration: 180ms;
+    transition-timing-function: ease-out;
+}
+
+.settings-root.is-open {
+    display: flex;
+    opacity: 1;
+}
+
+.settings-backdrop {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background-color: rgba(3, 8, 18, 0.88);
+}
+
+.settings-card {
+    position: relative;
+    width: 720px;
+    max-width: 92%;
+    max-height: 92%;
+    padding: 34px 42px 25px 42px;
+    background-color: rgba(8, 19, 32, 0.98);
+    border-left-width: 3px;
+    border-left-color: rgb(0, 240, 255);
+    border-right-width: 1px;
+    border-right-color: rgb(61, 93, 111);
+    border-top-width: 1px;
+    border-top-color: rgb(61, 93, 111);
+    border-bottom-width: 1px;
+    border-bottom-color: rgb(61, 93, 111);
+    opacity: 0;
+    scale: 0.96 0.96;
+    transition-property: opacity, scale;
+    transition-duration: 220ms;
+    transition-timing-function: ease-out;
+}
+
+.settings-root.is-open .settings-card {
+    opacity: 1;
+    scale: 1 1;
+}
+
+.settings-topline {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.settings-eyebrow {
+    color: rgb(0, 240, 255);
+    font-size: 11px;
+    -unity-font-style: bold;
+}
+
+.settings-title {
+    margin-top: 7px;
+    color: rgb(239, 248, 255);
+    font-size: 32px;
+    -unity-font-style: bold;
+}
+
+.settings-close {
+    min-width: 100px;
+    height: 34px;
+    margin-top: 4px;
+    padding-left: 12px;
+    padding-right: 12px;
+    color: rgb(239, 248, 255);
+    background-color: rgb(19, 38, 53);
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-color: rgb(57, 91, 109);
+    border-right-color: rgb(57, 91, 109);
+    border-top-color: rgb(57, 91, 109);
+    border-bottom-color: rgb(57, 91, 109);
+    border-radius: 2px;
+    -unity-font-style: bold;
+    transition-property: background-color, scale;
+    transition-duration: 120ms;
+}
+
+.settings-close:hover,
+.settings-close:focus {
+    color: rgb(8, 19, 32);
+    background-color: rgb(0, 240, 255);
+    scale: 1.04 1.04;
+}
+
+.settings-copy {
+    margin-top: 12px;
+    margin-bottom: 20px;
+    color: rgb(169, 194, 205);
+    font-size: 13px;
+}
+
+.settings-rule {
+    height: 1px;
+    background-color: rgb(38, 65, 78);
+}
+
+.settings-rule-spaced {
+    margin-top: 19px;
+    margin-bottom: 19px;
+}
+
+.settings-section-label {
+    margin-top: 18px;
+    margin-bottom: 8px;
+    color: rgb(255, 200, 90);
+    font-size: 10px;
+    -unity-font-style: bold;
+}
+
+.settings-slider {
+    height: 48px;
+    margin-top: 3px;
+    margin-bottom: 1px;
+    color: rgb(218, 234, 241);
+    font-size: 11px;
+}
+
+.settings-slider .unity-base-slider__tracker {
+    background-color: rgb(31, 54, 68);
+}
+
+.settings-slider .unity-base-slider__dragger {
+    background-color: rgb(0, 240, 255);
+    border-radius: 4px;
+}
+
+.settings-dropdown {
+    height: 40px;
+    margin-bottom: 5px;
+    color: rgb(218, 234, 241);
+    font-size: 11px;
+}
+
+.settings-dropdown .unity-base-popup-field__input {
+    color: rgb(0, 240, 255);
+    background-color: rgb(15, 31, 45);
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-color: rgb(49, 79, 94);
+    border-right-color: rgb(49, 79, 94);
+    border-top-color: rgb(49, 79, 94);
+    border-bottom-color: rgb(49, 79, 94);
+}
+
+.settings-toggle {
+    height: 32px;
+    margin-top: 3px;
+    color: rgb(218, 234, 241);
+    font-size: 11px;
+}
+
+.settings-footer {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 21px;
+    padding-top: 14px;
+    border-top-width: 1px;
+    border-top-color: rgb(38, 65, 78);
+}
+
+.settings-footer-copy {
+    color: rgb(114, 140, 152);
+    font-size: 8px;
+}
+
+.settings-footer-key {
+    color: rgb(0, 240, 255);
+    font-size: 9px;
+    -unity-font-style: bold;
+}

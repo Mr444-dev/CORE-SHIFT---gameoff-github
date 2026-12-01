@@ -1,0 +1,32 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="settings-root" class="settings-root">
+        <ui:VisualElement class="settings-backdrop" />
+        <ui:VisualElement class="settings-card">
+            <ui:VisualElement class="settings-topline">
+                <ui:VisualElement>
+                    <ui:Label text="CORE // SHIFT     /     SYSTEM TUNING" class="settings-eyebrow" />
+                    <ui:Label text="SIGNAL SETTINGS" class="settings-title" />
+                </ui:VisualElement>
+                <ui:Button name="close-settings" text="CLOSE  ×" class="settings-close" />
+            </ui:VisualElement>
+            <ui:Label text="Tune the render signal for your display and motion comfort." class="settings-copy" />
+            <ui:VisualElement class="settings-rule" />
+
+            <ui:Label text="OUTPUT" class="settings-section-label" />
+            <ui:Slider name="master-volume" label="MASTER AUDIO" low-value="0" high-value="1" value="0.72" class="settings-slider" />
+            <ui:Slider name="post-fx" label="POST PROCESS + SCREEN FX" low-value="0" high-value="1" value="0.82" class="settings-slider" />
+            <ui:Slider name="render-scale" label="INTERNAL RENDER SCALE" low-value="0.75" high-value="1.15" value="1" class="settings-slider" />
+
+            <ui:VisualElement class="settings-rule settings-rule-spaced" />
+            <ui:Label text="DISPLAY + ACCESSIBILITY" class="settings-section-label" />
+            <ui:DropdownField name="graphics-preset" label="GRAPHICS PROFILE" class="settings-dropdown" />
+            <ui:Toggle name="fullscreen" label="FULLSCREEN DISPLAY" class="settings-toggle" />
+            <ui:Toggle name="reduced-motion" label="REDUCE MOTION + FLASH" class="settings-toggle" />
+
+            <ui:VisualElement class="settings-footer">
+                <ui:Label text="BLOOM  /  FILM GRAIN  /  COLOR GRADE  /  CHROMATIC RESPONSE" class="settings-footer-copy" />
+                <ui:Label text="ESC TO CLOSE" class="settings-footer-key" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

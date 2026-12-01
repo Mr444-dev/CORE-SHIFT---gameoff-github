@@ -112,3 +112,22 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Third-party packages are locally installed and are not redistributed in the source repository.
+/Assets/Feel/
+/Assets/Feel.meta
+/Assets/Inguz Media Studio/
+/Assets/Inguz Media Studio.meta
+/Assets/JMO Assets/
+/Assets/JMO Assets.meta
+/Assets/Plugins/
+/Assets/Plugins.meta
+/Assets/BlackMassSoftware/
+/Assets/BlackMassSoftware.meta
+/Assets/Resources/
+/Assets/Resources.meta
+/Packages/com.kyrylokuzyk.primetween.tgz
+
+# Local editor tooling and recovery content.
+/.serena/
+/Assets/_Recovery/

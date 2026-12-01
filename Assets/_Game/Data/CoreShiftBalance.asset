@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cd815d771ddd724f89056d8cc1669fb, type: 3}
+  m_Name: CoreShiftBalance
+  m_EditorClassIdentifier: Assembly-CSharp::CoreShift.CoreShiftBalance
+  roundSeconds: 90
+  arenaWidth: 30
+  arenaHeight: 16
+  cameraHeight: 18
+  maxEnergy: 100
+  controlledDrainPerSecond: 6.25
+  cursorRadius: 1.25
+  possessionCooldown: 1.5
+  possessionProtection: 0.18
+  hitProtection: 0.2
+  frameAbilityCooldown: 4.5
+  lightDashDuration: 0.18
+  lightDashSpeed: 17
+  heavyBraceDuration: 0.85
+  heavyBraceDamageMultiplier: 0.45
+  heavyPassiveDamageMultiplier: 0.8
+  firstArenaEventMinTime: 16
+  firstArenaEventMaxTime: 22
+  arenaEventIntervalMin: 18
+  arenaEventIntervalMax: 24
+  arenaEventWarning: 1.35
+  arenaSurgeDamage: 28
+  arenaSurgeRadius: 2.35
+  energyRelayAmount: 24
+  energyRelayLifetime: 9
+  arenaEventSafeDistance: 4.5
+  weaponCacheLifetime: 9
+  weaponCacheEventChance: 0.25
+  weaponOverdriveDuration: 8
+  weaponOverdriveDamageMultiplier: 1.3
+  heavyBlastRadius: 1.55
+  heavyBlastDamageMultiplier: 0.4
+  weaponOverdriveSplashMultiplier: 1.35
+  phaseTwoAttackPeriodMultiplier: 0.9
+  phaseThreeAttackPeriodMultiplier: 0.78
+  initialEnemies: 3
+  maxEnemyCount: 10
+  actorPoolPerType: 11
+  projectilePoolSize: 192
+  minPlayerSpawnDistance: 4
+  minActorSpawnDistance: 1.2
+  spawnTelegraph: 0.75
+  light:
+    moveSpeed: 6
+    collisionRadius: 0.32
+    fireInterval: 0.24
+    projectileDamage: 25
+    projectileSpeed: 14
+    projectileLifetime: 3
+    aiPreferredRange: 6.5
+    aiOrbitSpeedFraction: 0.55
+    aiAttackPeriod: 1.2
+    aiTelegraph: 0.55
+  heavy:
+    moveSpeed: 3.8
+    collisionRadius: 0.48
+    fireInterval: 0.75
+    projectileDamage: 18
+    projectileSpeed: 12
+    projectileLifetime: 3
+    aiPreferredRange: 5
+    aiOrbitSpeedFraction: 0
+    aiAttackPeriod: 1.8
+    aiTelegraph: 0.72
